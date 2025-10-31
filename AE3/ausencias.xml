@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<ausencias>
+  <ausencia id="1">
+    <timestamp>2025-10-31T11:11:26.6081696+01:00</timestamp>
+    <alumno_id>1</alumno_id>
+    <asignatura_id>mates</asignatura_id>
+    <curso>22</curso>
+    <tipo>dafd</tipo>
+    <justificada>no</justificada>
+  </ausencia>
+</ausencias>

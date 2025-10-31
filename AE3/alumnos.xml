@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<alumnos>
+  <alumno id="1">
+    <nombre>Pedro</nombre>
+    <curso>dam2</curso>
+    <dni>20202020a</dni>
+    <fecha_nacimiento>2025 10 21</fecha_nacimiento>
+    <correo_padres>joaq@ndn.com</correo_padres>
+    <nombre_madre>mdfd</nombre_madre>
+    <nombre_padre>af</nombre_padre>
+  </alumno>
+</alumnos>

@@ -1,0 +1,1 @@
+El texto a sido mejorado para una mejor comprensión con chat gpt, sobre todo en el uso de import org.w3c.dom.*; para la gestión DOM que no entendia
